@@ -25,6 +25,11 @@ Open `index.html` in a browser, or run `python3 -m http.server 8000` from this d
 
 To publish when ready, open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select **main** and **/(root)**, then save. GitHub will display the site URL after deployment.
 
+## Publication development
+
+- [Policy publication catalog](docs/policy-catalog.md) — proposed series and portfolio.
+- [Branded publishing workflow](docs/publication-workflow.md) — HTML templates, review, metrics and Word/PDF export guidance.
+
 ## Editorial standards
 
 Replace demonstration records with reviewed materials, official source links, verification dates and evidence limitations before presenting them as current policy information. Keep confidential information and credentials out of this public repository.
