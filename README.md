@@ -1,18 +1,36 @@
 # Community Resilience Policy Institute
 
-Science-informed policy for healthier communities.
+*Science-informed policy for healthier communities.*
 
-An interdisciplinary California policy initiative translating
-health research into practical state, county, and city policies.
+A proposed California policy institute translating health and social science into practical state, county, and city policy resources.
 
-## Planned website
+## Website prototype
 
-- Home
-- Policy Watch
-- Policy Library
-- About
+The site is a self-contained static website in `index.html`. It includes:
 
-## Project status
+- Home with original SVG branding and a California neighborhood illustration
+- Policy Watch with search, jurisdiction and topic filters
+- Policy Library with document-type and archive filters
+- About with proposed mission, governance and scientific standards
 
-Early development. Website prototype and research resources
-will be added.
+Policy records and publication entries are illustrative. They are not verified legislative actions or completed research publications.
+
+## Preview locally
+
+Open `index.html` in a browser, or run `python3 -m http.server 8000` from this directory and visit `http://localhost:8000`.
+
+## GitHub Pages
+
+To publish when ready, open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select **main** and **/(root)**, then save. GitHub will display the site URL after deployment.
+
+## Editorial standards
+
+Replace demonstration records with reviewed materials, official source links, verification dates and evidence limitations before presenting them as current policy information. Keep confidential information and credentials out of this public repository.
+
+## Related project
+
+[California Mental Health Bill Watch](https://github.com/calpsychbills/mh-bill-watch) remains a separate project. This prototype does not modify or automatically synchronize with it.
+
+## Status
+
+Early concept prototype. The institute's governance, funding and publications remain proposed.
