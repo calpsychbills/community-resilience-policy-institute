@@ -15,6 +15,8 @@ The site is a self-contained static website in `index.html`. It includes:
 
 Policy records and publication entries are illustrative. They are not verified legislative actions or completed research publications.
 
+The dedicated `bill-watch.html` resource page introduces the independently maintained Mental Health Bill Watch app and is linked from Policy Watch.
+
 ## Preview locally
 
 Open `index.html` in a browser, or run `python3 -m http.server 8000` from this directory and visit `http://localhost:8000`.
